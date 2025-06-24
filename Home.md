@@ -53,7 +53,7 @@ Le projet est divisé en deux modules, chacun hébergé dans un dépôt GitHub :
 ### 🔧 Dépôts GitHub
 
 - **Télécommande (Controller)**  
-  [📁 VIBRASENS_controller](https://github.com/lucas-crunch/VIBRASENS_controller)
+  [📁 VIBRASENS_controller](https://github.com/lucas-crunch/VIBRASENS_controleur)
 
 - **Module Vibrant (Housse)**  
   [📁 VIBRASENS_vibrator](https://github.com/lucas-crunch/VIBRASENS_vibrator)

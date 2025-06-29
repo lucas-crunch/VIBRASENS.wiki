@@ -8,7 +8,7 @@ Il permet d’apporter une stimulation sensorielle simple et adaptée à travers
 
 ## 🧠 Contexte
 
-Ce projet est né dans le cadre du **projet fil rouge de l’UTBM - Le voyage inclusif**, en partenariat avec :
+Ce projet est né dans le cadre d'un partenariat avec :
 - L’**Adapei 90** (association accompagnant les personnes en situation de handicap),
 - Le **Crunch Lab – UTBM** (Fablab de l’UTBM),
 - Des enseignants-chercheurs, designers et étudiants impliqués dans les sciences de l’ingénieur et le design social.

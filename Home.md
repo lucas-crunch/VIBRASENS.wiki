@@ -2,23 +2,28 @@
 
 ## 🧩 Présentation Générale
 
-**VIBRASENS** est un système imaginé et conçu pour stimuler le **sens vibratoire** chez des **enfants en situation de polyhandicap**, de manière douce, localisée et contrôlée à distance.
+**VIBRASENS** est un dispositif destiné à stimuler le sens vibratoire de manière **douce, localisée et contrôlable à distance**, à destination d’enfants en situation de **polyhandicap**.  
+Il permet d’apporter une stimulation sensorielle simple et adaptée à travers une housse textile vibrante, pilotée à distance.
+
+
+## 🧠 Contexte
+
+Ce projet est né dans le cadre du **projet fil rouge de l’UTBM - Le voyage inclusif**, en partenariat avec :
+- L’**Adapei 90** (association accompagnant les personnes en situation de handicap),
+- Le **Crunch Lab – UTBM** (Fablab de l’UTBM),
+- Des enseignants-chercheurs, designers et étudiants impliqués dans les sciences de l’ingénieur et le design social.
+
+--- 
 
 Notre solution ?  
 👉 Une **housse portative et adaptable** intégrant un système vibrant, **connectée sans fil** à une télécommande simple d’utilisation.
 
----
-
-## 🎯 Objectifs du Projet
-
-- Stimuler un sens souvent sous-exploité : **la sensibilité vibratoire**.
-- Offrir une solution **portable**, **non invasive** et **simple à mettre en œuvre**.
-- Permettre à l’aidant d’interagir à distance grâce à une **télécommande Bluetooth**.
-- Adapter le dispositif à la morphologie et aux besoins de chaque enfant.
-
----
-
 ## 🛠️ Description du Produit
+Le système comprend :
+- 🎽 Une **housse textile portable**, adaptable à différentes zones du corps
+- 📦 Un **module vibrant**, inséré dans la housse
+- 📡 Une **télécommande Wi-Fi** permettant de piloter le module à distance
+- 🎚️ Une **interface simple** permettant le réglage de la fréquence, de l’intensité et de la durée des vibrations
 
 ### 🧵 La Housse Vibrante
 
@@ -59,22 +64,25 @@ Le projet est divisé en deux modules, chacun hébergé dans un dépôt GitHub :
   [📁 VIBRASENS_vibrator](https://github.com/lucas-crunch/VIBRASENS_vibrator)
 
 Ces dépôts contiennent :
-- Le firmware des microcontrôleurs
+- Les firmwares des microcontrôleurs
 - Les schémas électroniques
 - Les instructions de compilation et de flash
 - Les modèles 3D prêt à être imprimés
 
 ---
 
-## 🚀 Perspectives et Améliorations Futures
+## 👥 Équipe projet
 
--
+**Porteurs :**
+- Anne Wiart – Adapei 90  
+- Rémi Coutant – Directeur Adapei 90  
+- UTBM & Crunch Lab :  
+  - Lucas Romary – Ingénieur, Fabmanager  
+  - Marjorie Barcella – Designer, Enseignante-Chercheure  
+  - Florence Bazzaro – Enseignante-Chercheure
 
----
-
-## 🙌 Remerciements
-
-Ce projet a été rendu possible grâce à la collaboration d’experts en santé, d’ingénieurs et de designers engagés dans l’inclusion et l’innovation sociale.
+**Contributeurs :**
+Eugénie Drecq, Samia Charit, Liam Deroses, Elisa Jérôme, Angèle Combes, Pierre-Louis Bainier, Samuel Marine, Muhammad Radhi Bin Zahid, Enora Brunel, Vanessa Dumon, Sandrine Touchard
 
 ---
 

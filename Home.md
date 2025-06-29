@@ -28,7 +28,7 @@ Le système comprend :
 ### 🧵 La Housse Vibrante
 
 - Conçue pour être **fixée sur différentes parties du corps** à l’aide de **sangles réglables** et **boutons de maintien**.
-- Intègre un ou plusieurs **moteurs vibrants** pilotés par un microcontrôleur.
+- Intègre un **moteur vibrant** piloté par un microcontrôleur.
 - Entièrement **portative** et compatible avec l’usage en fauteuil ou au lit.
 
 ### 📡 La Télécommande Bluetooth
@@ -37,7 +37,7 @@ Le système comprend :
 - Fonctions disponibles :
   - Allumer / Éteindre les vibrations
   - Régler l’**intensité** des vibrations
-- Connexion sécurisée et stable via **Bluetooth Low Energy (BLE)**.
+- Connexion sécurisée et stable via **Wi-Fi**.
 
 ---
 

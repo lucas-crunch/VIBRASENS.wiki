@@ -61,7 +61,7 @@ Le projet est divisé en deux modules, chacun hébergé dans un dépôt GitHub :
   [📁 VIBRASENS_controller](https://github.com/lucas-crunch/VIBRASENS_controleur)
 
 - **Module Vibrant (Housse)**  
-  [📁 VIBRASENS_vibrator](https://github.com/lucas-crunch/VIBRASENS_vibreur)
+  [📁 VIBRASENS_vibreur](https://github.com/lucas-crunch/VIBRASENS_vibreur)
 
 Ces dépôts contiennent :
 - Les firmwares des microcontrôleurs
